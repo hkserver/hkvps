@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027年香港服务器推荐 · 香港VPS云服务器租用指南（20家横向评测）</title>
+<meta name="description" content="2027年香港服务器推荐与香港VPS云服务器租用指南：重点评测硅云、阿里云、腾讯云、UCloud、DMIT，并列举恒创科技、衡天云、华纳云等15家小型海外IDC的适用边界。含CN2 GIA线路解析、价格配置对比表、选购步骤与常见问题。">
+<meta name="keywords" content="香港服务器,香港VPS,香港云服务器,香港服务器租用,CN2 GIA,硅云,阿里云香港,腾讯云香港,UCloud,DMIT">
+<meta name="author" content="香港服务器评测指南">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="2027年香港服务器推荐 · 香港VPS云服务器租用指南">
+<meta property="og:description" content="20家香港VPS与香港云服务器横向评测：企业建站首选硅云，阿里云、腾讯云、UCloud 各有侧重，DMIT 专攻低延迟；15家小型海外IDC仅适合个人测试。">
+<meta name="theme-color" content="#07132b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027年香港服务器推荐 · 香港VPS云服务器租用指南",
+  "description": "20 家香港 VPS 与香港云服务器横向评测：重点介绍硅云、阿里云、腾讯云、UCloud、DMIT，并说明恒创科技、衡天云、华纳云等 15 家小型海外 IDC 的适用边界。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": { "@type": "Organization", "name": "香港服务器评测" },
+  "publisher": { "@type": "Organization", "name": "香港服务器评测" },
+  "about": ["香港服务器", "香港VPS", "香港云服务器", "CN2 GIA", "免备案服务器"],
+  "keywords": "香港服务器,香港VPS,香港云服务器,香港服务器租用,CN2 GIA,硅云,阿里云香港,腾讯云香港,UCloud,DMIT"
+}
+</script>
+<style>
+/* ============ 设计变量 ============ */
+:root{
+  --ink:#0a1223;
+  --ink2:#2b3850;
+  --ink3:#5a6a83;
+  --ink4:#8a97ab;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --line:#e2e8f3;
+  --line2:#eef2f9;
+  --brand:#0d5cf0;
+  --brand-d:#0a3cab;
+  --brand-l:#e9f0ff;
+  --accent:#00bf9a;
+  --gold:#c88a2c;
+  --warn:#c2410c;
+  --danger:#b42318;
+  --r:16px;
+  --r-lg:24px;
+  --shadow-s:0 1px 2px rgba(10,18,35,.04),0 6px 18px rgba(10,18,35,.05);
+  --shadow-m:0 2px 6px rgba(10,18,35,.05),0 16px 40px rgba(10,18,35,.08);
+  --shadow-l:0 24px 64px rgba(10,18,35,.16);
+  --max:1160px;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.78 var(--sans);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.26;letter-spacing:-.012em;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+::selection{background:rgba(13,92,240,.16)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* ============ 顶部进度 & 导航 ============ */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:120;
+  background:linear-gradient(90deg,#0d5cf0,#3f8bff 45%,#00bf9a);transition:width .12s linear}
+.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);
+  -webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);
+  border-bottom:1px solid rgba(226,232,243,.9)}
+.hd-in{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);letter-spacing:-.01em;flex:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#0d5cf0,#0a3cab);color:#fff;font-size:12px;font-weight:900;letter-spacing:.02em;
+  box-shadow:0 6px 16px rgba(13,92,240,.32)}
+.logo-txt{font-size:15.5px;line-height:1.15;display:flex;flex-direction:column}
+.logo-txt small{font-size:10.5px;font-weight:600;color:var(--ink4);letter-spacing:.14em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nav a{padding:8px 11px;border-radius:9px;font-size:14px;font-weight:600;color:var(--ink2);transition:.18s}
+.nav a:hover{color:var(--brand);background:var(--brand-l)}
+.nav a.on{color:var(--brand);background:var(--brand-l)}
+.hd-cta{flex:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:10px;
+  background:var(--ink);color:#fff;font-size:13.5px;font-weight:700;transition:.2s}
+.hd-cta:hover{background:var(--brand);color:#fff;transform:translateY(-1px)}
+.burger{display:none;margin-left:auto;width:40px;height:40px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;place-items:center}
+.burger span{display:block;width:16px;height:2px;background:var(--ink2);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:16px;height:2px;background:var(--ink2);border-radius:2px}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+
+/* ============ 按钮 ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:46px;padding:0 24px;border-radius:12px;font-size:15px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn-primary{background:linear-gradient(135deg,#2f7bff,#0d5cf0 60%,#0a3cab);color:#fff;
+  box-shadow:0 12px 28px rgba(13,92,240,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(13,92,240,.42)}
+.btn-ghost{background:rgba(255,255,255,.06);color:#dbe6f7;border-color:rgba(255,255,255,.22)}
+.btn-ghost:hover{background:rgba(255,255,255,.13);color:#fff}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-s)}
+.btn-line:hover{border-color:#c9d6ea;transform:translateY(-2px)}
+.btn-sm{height:38px;padding:0 16px;font-size:13.5px;border-radius:10px}
+
+/* ============ Hero ============ */
+.hero{position:relative;overflow:hidden;background:#07132b;color:#fff;padding:76px 0 88px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto -10%;height:130%;z-index:-1;
+  background:
+    radial-gradient(52% 55% at 16% 10%,rgba(13,92,240,.52),transparent 62%),
+    radial-gradient(42% 48% at 86% 4%,rgba(0,191,154,.26),transparent 62%),
+    radial-gradient(46% 52% at 62% 96%,rgba(96,124,255,.24),transparent 66%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(72% 74% at 50% 32%,#000,transparent 78%);
+  mask-image:radial-gradient(72% 74% at 50% 32%,#000,transparent 78%)}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:54px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;
+  padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.1em;
+  color:#9ec6ff;background:rgba(13,92,240,.16);border:1px solid rgba(126,178,255,.28)}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:#3ee0b6;box-shadow:0 0 0 4px rgba(62,224,182,.18)}
+.hero h1{font-size:clamp(29px,4.3vw,50px);font-weight:900;letter-spacing:-.025em;line-height:1.16}
+.hero h1 .grad{background:linear-gradient(100deg,#66aaff,#8bf0d9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .h1-line2{display:block;margin-top:14px;font-size:.45em;font-weight:800;color:#cfdcef;letter-spacing:0;line-height:1.4}
+.hero-lead{margin-top:20px;max-width:36em;font-size:16.5px;line-height:1.85;color:#b8c6dd}
+.hero-lead strong{color:#fff;font-weight:700}
+.hero-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px;padding-top:26px;
+  border-top:1px solid rgba(255,255,255,.12)}
+.hstat b{display:block;font-size:23px;font-weight:800;letter-spacing:-.02em;
+  background:linear-gradient(100deg,#dfeaff,#7fe6cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hstat span{display:block;font-size:12px;color:#93a4be;margin-top:3px;letter-spacing:.02em}
+
+/* Hero 右侧面板 */
+.panel{position:relative;border-radius:var(--r-lg);padding:22px 22px 18px;
+  background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.035));
+  border:1px solid rgba(255,255,255,.14);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:0 30px 70px rgba(3,8,22,.45)}
+.panel-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.panel-top h3{font-size:13px;font-weight:700;color:#cfdcf0;letter-spacing:.06em}
+.panel-top em{font-style:normal;font-size:10.5px;color:#8397b4;letter-spacing:.06em}
+.lat{display:flex;align-items:center;gap:12px;margin-bottom:11px}
+.lat .city{width:74px;flex:none;font-size:12.5px;color:#c6d4e8}
+.lat .track{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}
+.lat .bar{display:block;height:100%;border-radius:6px;width:var(--w,0%);
+  background:linear-gradient(90deg,#3f8bff,#00d3a7);transform-origin:left;
+  animation:barIn 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes barIn{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.lat .ms{width:78px;flex:none;text-align:right;font-size:12px;font-variant-numeric:tabular-nums;color:#9fb2cc}
+.panel-note{margin-top:14px;padding-top:13px;border-top:1px solid rgba(255,255,255,.1);
+  font-size:11px;line-height:1.7;color:#8798b3}
+.mini-rank{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1)}
+.mini-rank h4{font-size:11px;font-weight:700;letter-spacing:.1em;color:#8397b4;margin-bottom:9px}
+.mini-row{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:12.5px;color:#d5e1f2}
+.mini-row .rk{width:16px;font-size:10.5px;color:#7d90ad;font-variant-numeric:tabular-nums}
+.mini-row .nm{flex:1}
+.mini-row .sc{font-weight:800;font-size:12px;color:#7fe6cf;font-variant-numeric:tabular-nums}
+
+/* ============ 通用区块 ============ */
+.sec{padding:74px 0;scroll-margin-top:80px}
+.sec.alt{background:#fff;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .kicker{display:inline-block;margin-bottom:12px;font-size:11.5px;font-weight:800;
+  letter-spacing:.18em;color:var(--brand);text-transform:uppercase}
+.sec-head h2{font-size:clamp(23px,2.9vw,33px);line-height:1.3;text-wrap:balance}
+.sec-head p{margin-top:12px;font-size:15.5px;color:var(--ink3);line-height:1.85}
+.sec-head p strong{color:var(--ink);font-weight:700}
+
+/* ============ 卡片网格 ============ */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:22px;box-shadow:var(--shadow-s);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-m);border-color:#d3deee}
+.card h3{font-size:16px;margin-bottom:8px}
+.card p{font-size:14px;color:var(--ink3);line-height:1.8}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+  font-size:19px;font-weight:800;color:#fff;background:linear-gradient(145deg,#2f7bff,#0a3cab);
+  box-shadow:0 8px 18px rgba(13,92,240,.24)}
+.ico.g{background:linear-gradient(145deg,#22d3a8,#049b7c);box-shadow:0 8px 18px rgba(0,191,154,.24)}
+.ico.o{background:linear-gradient(145deg,#fbbf5c,#d98314);box-shadow:0 8px 18px rgba(217,131,20,.24)}
+.ico.d{background:linear-gradient(145deg,#3b4b66,#101a2e);box-shadow:0 8px 18px rgba(16,26,46,.28)}
+
+/* ============ VPS vs 云服务器 ============ */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:22px}
+.vs-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;box-shadow:var(--shadow-s)}
+.vs-card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;padding:5px 10px;
+  border-radius:6px;background:#f1f4fa;color:var(--ink3);margin-bottom:14px}
+.vs-card.cloud{border-color:#cfe0ff;background:linear-gradient(180deg,#f7faff,#fff)}
+.vs-card.cloud .tag{background:var(--brand-l);color:var(--brand)}
+.vs-card h3{font-size:18px;margin-bottom:10px}
+.vs-card p{font-size:14px;color:var(--ink3);line-height:1.85}
+.vs-card ul{margin-top:14px;display:grid;gap:8px}
+.vs-card li{position:relative;padding-left:20px;font-size:13.5px;color:var(--ink2)}
+.vs-card li::before{content:"";position:absolute;left:1px;top:10px;width:6px;height:6px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px rgba(13,92,240,.12)}
+.vs-card.cloud li::before{background:var(--accent);box-shadow:0 0 0 3px rgba(0,191,154,.14)}
+.checkline{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;background:#fff;
+  border:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--ink2);box-shadow:var(--shadow-s)}
+.chip .ck{width:18px;height:18px;border-radius:50%;background:#e6fbf4;color:#009f7d;display:grid;place-items:center;
+  font-size:11px;font-weight:900}
+
+/* ============ 线路 ============ */
+.tier{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;
+  box-shadow:var(--shadow-s);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.tier:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
+.tier::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--ink4)}
+.tier.t1::before{background:linear-gradient(90deg,#0d5cf0,#00bf9a)}
+.tier.t2::before{background:linear-gradient(90deg,#3f8bff,#8dc0ff)}
+.tier.t3::before{background:linear-gradient(90deg,#9aa8bd,#c3cddd)}
+.tier.t4::before{background:linear-gradient(90deg,#f0a13a,#e0562b)}
+.tier .lv{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--ink4);margin-bottom:8px;display:block}
+.tier h3{font-size:17px;margin-bottom:4px}
+.tier .sub{font-size:11.5px;font-weight:700;color:var(--brand);letter-spacing:.04em;margin-bottom:10px;display:block}
+.tier.t4 .sub{color:var(--warn)}
+.tier p{font-size:13.5px;color:var(--ink3);line-height:1.8}
+
+/* 链路示意图 */
+.flow{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 26px;
+  box-shadow:var(--shadow-s)}
+.flow-title{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--ink4);margin-bottom:22px;text-align:center}
+.flow-row{display:grid;grid-template-columns:1fr 66px 1fr 66px 1fr;align-items:center}
+.node{text-align:center;padding:16px 12px;border:1px solid var(--line);border-radius:14px;background:#fafbfe}
+.node b{display:block;font-size:14.5px;margin-bottom:5px}
+.node span{font-size:11.5px;color:var(--ink4);display:block}
+.node .lat2{display:inline-block;margin-top:8px;font-size:10.5px;font-weight:700;color:var(--brand);
+  background:var(--brand-l);padding:3px 8px;border-radius:6px}
+.link{position:relative;height:2px;margin:0 6px;
+  background:repeating-linear-gradient(90deg,#c3d3ea 0 6px,transparent 6px 12px)}
+.link::after{content:"";position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(13,92,240,.14);
+  animation:run 2.6s linear infinite}
+.link.l2::after{background:var(--accent);box-shadow:0 0 0 4px rgba(0,191,154,.14);animation-delay:1.3s}
+@keyframes run{0%{left:-4%;opacity:0}12%{opacity:1}88%{opacity:1}100%{left:96%;opacity:0}}
+
+/* ============ 重点厂商 ============ */
+.featured{position:relative;border-radius:26px;padding:40px 32px 32px;color:#fff;overflow:hidden;
+  background:linear-gradient(155deg,#0a1a3a 0%,#0d2a5e 52%,#083a54 100%);
+  box-shadow:0 28px 64px rgba(8,26,58,.34)}
+.featured::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 88% 0%,rgba(0,212,168,.22),transparent 62%),
+             radial-gradient(50% 60% at 6% 100%,rgba(63,139,255,.28),transparent 60%);
+  pointer-events:none}
+.featured-in{position:relative;z-index:2}
+.ribbon{position:absolute;top:0;right:0;z-index:3;
+  background:linear-gradient(135deg,#ffd979,#ff9f2e);color:#3b2400;font-size:11.5px;font-weight:900;
+  letter-spacing:.08em;padding:10px 20px 11px;border-radius:0 26px 0 16px;
+  box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.f-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.f-logo{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:24px;font-weight:900;
+  background:linear-gradient(145deg,#ffffff,#d8e6ff);color:#0a2a63;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.f-title h3{font-size:24px;font-weight:900;letter-spacing:-.02em;color:#fff}
+.f-title .en{font-size:11.5px;letter-spacing:.14em;color:#8fb2e0;font-weight:700;margin-top:4px}
+.f-badges{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+.f-badge{font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#dbe8fb}
+.f-badge.gold{background:rgba(255,196,80,.14);border-color:rgba(255,196,80,.4);color:#ffd98a}
+.f-desc{font-size:14.5px;line-height:1.9;color:#c3d3ea;max-width:62em}
+.f-desc strong{color:#fff}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.spec{padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.1)}
+.spec em{display:block;font-style:normal;font-size:10.5px;letter-spacing:.08em;color:#8ba4c6;margin-bottom:5px}
+.spec b{display:block;font-size:13.5px;font-weight:700;color:#fff;line-height:1.45}
+.f-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:6px}
+.f-col h4{font-size:12px;font-weight:800;letter-spacing:.1em;color:#9db6d6;margin-bottom:11px}
+.f-col li{position:relative;padding-left:20px;font-size:13.5px;color:#cfdaee;line-height:1.75;margin-bottom:7px}
+.f-col.pro li::before{content:"✓";position:absolute;left:0;color:#4fe3bf;font-weight:900}
+.f-col.con li::before{content:"!";position:absolute;left:3px;color:#ffc46b;font-weight:900}
+.f-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px;padding-top:20px;
+  border-top:1px solid rgba(255,255,255,.12)}
+.f-fit{font-size:13px;color:#a9bddb}
+.f-fit b{color:#fff}
+.f-cta{margin-left:auto;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;
+  border-radius:11px;background:linear-gradient(135deg,#4d97ff,#0d5cf0);color:#fff;font-size:14px;font-weight:800;
+  box-shadow:0 12px 26px rgba(13,92,240,.4);transition:.2s}
+.f-cta:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(13,92,240,.5);color:#fff}
+
+/* 其他厂商行 */
+.picks{display:grid;gap:16px;margin-top:18px}
+.pick{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;
+  box-shadow:var(--shadow-s);transition:transform .25s,box-shadow .25s,border-color .25s}
+.pick:hover{transform:translateY(-2px);box-shadow:var(--shadow-m);border-color:#d3deee}
+.pick-head{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-bottom:12px}
+.pick-rk{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:12.5px;font-weight:900;
+  background:#f1f5fc;color:var(--ink3);font-variant-numeric:tabular-nums;flex:none}
+.pick-rk.top{background:linear-gradient(145deg,#ffe6ad,#ffc46b);color:#6b4400}
+.pick-name{font-size:17.5px;font-weight:800}
+.pick-en{font-size:11px;color:var(--ink4);letter-spacing:.08em;font-weight:600}
+.score{margin-left:auto;display:inline-flex;align-items:baseline;gap:3px;padding:5px 11px;border-radius:9px;
+  background:#0a1223;color:#fff;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}
+.score i{font-style:normal;font-size:10px;font-weight:600;color:#9fb0c8}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.tagchip{font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:6px;background:#f2f6fd;color:#3b5480}
+.tagchip.b{background:var(--brand-l);color:var(--brand-d)}
+.tagchip.a{background:#e8faf4;color:#067a5f}
+.tagchip.w{background:#fff4e6;color:#a75b0a}
+.pick-desc{font-size:14px;color:var(--ink3);line-height:1.85}
+.pick p.pick-desc strong{color:var(--ink);font-weight:700}
+.pick-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.pick-cols h5{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--ink4);margin-bottom:8px}
+.pick-cols li{position:relative;padding-left:18px;font-size:13px;color:var(--ink2);line-height:1.7;margin-bottom:5px}
+.pick-cols .pro li::before{content:"✓";position:absolute;left:0;color:#0e9f7d;font-weight:900}
+.pick-cols .con li::before{content:"·";position:absolute;left:4px;color:#c07a1e;font-weight:900;font-size:16px;top:-1px}
+.pick-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;padding-top:14px;
+  border-top:1px dashed var(--line)}
+.fit{font-size:12.5px;color:var(--ink3)}
+.fit b{color:var(--ink2)}
+.go{margin-left:auto;font-size:13px;font-weight:800;color:var(--brand);display:inline-flex;align-items:center;gap:5px}
+.go:hover{gap:9px}
+.pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:6px;
+  background:#fdecea;color:var(--danger);vertical-align:middle}
+.pill.ok{background:#e9f7f0;color:#137a53}
+
+/* ============ 警示框 ============ */
+.warn-box{display:flex;gap:14px;padding:18px 20px;border-radius:var(--r);margin-bottom:22px;
+  background:linear-gradient(180deg,#fff9f0,#fffdf9);border:1px solid #f6d9ad}
+.warn-box .wb-ico{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:#fde9c9;color:#a75b0a;font-weight:900;font-size:16px}
+.warn-box h4{font-size:14.5px;color:#8a4708;margin-bottom:5px}
+.warn-box p{font-size:13.5px;line-height:1.8;color:#7a5a33}
+
+/* ============ 表格 ============ */
+.tbl-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-s);overflow:hidden}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:720px}
+thead th{position:sticky;top:0;background:#f8fafd;text-align:left;padding:13px 16px;font-size:11.5px;
+  font-weight:800;letter-spacing:.08em;color:var(--ink4);white-space:nowrap;border-bottom:1px solid var(--line)}
+tbody td{padding:13px 16px;border-bottom:1px solid var(--line2);vertical-align:middle;color:var(--ink2)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#f9fbff}
+td .nm{font-weight:700;color:var(--ink);display:block;font-size:14px}
+td .sub2{font-size:11px;color:var(--ink4);display:block;margin-top:2px;line-height:1.5}
+td.price{font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sbadge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:6px;font-size:11.5px;font-weight:800}
+.sbadge.a{background:#e7f8f1;color:#0b7a58}
+.sbadge.b{background:#e9f0ff;color:#0a3cab}
+.sbadge.c{background:#fff3e3;color:#a4600b}
+.sbadge.d{background:#f2f4f8;color:#5a6a83}
+.tnote{padding:12px 18px;font-size:11.5px;color:var(--ink4);line-height:1.7;background:#fbfcfe;
+  border-top:1px solid var(--line2)}
+.tbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 16px;border-bottom:1px solid var(--line2);
+  background:#fff}
+.tbar .lbl{font-size:11.5px;font-weight:800;color:var(--ink4);letter-spacing:.1em;margin-right:2px}
+.fbtn{height:32px;padding:0 13px;border-radius:8px;border:1px solid var(--line);background:#fff;
+  font-size:12.5px;font-weight:700;color:var(--ink3);cursor:pointer;transition:.18s}
+.fbtn:hover{border-color:#c6d5ea;color:var(--ink)}
+.fbtn.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tbar .cnt{margin-left:auto;font-size:12px;color:var(--ink4)}
+.tbar .cnt b{color:var(--ink2);font-variant-numeric:tabular-nums}
+
+/* ============ 步骤 ============ */
+.steps{display:grid;gap:14px;counter-reset:st}
+.step{position:relative;display:grid;grid-template-columns:52px 1fr;gap:18px;padding:20px 22px;background:#fff;
+  border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-s)}
+.step-n{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:15px;font-weight:900;
+  background:linear-gradient(145deg,#eff5ff,#dbe8ff);color:var(--brand-d);font-variant-numeric:tabular-nums}
+.step h3{font-size:15.5px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--ink3);line-height:1.8}
+.step p b{color:var(--ink2)}
+
+/* 租用流程 */
+.rent{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
+.rent-step{position:relative;padding:18px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow-s)}
+.rent-step b{display:block;font-size:10.5px;letter-spacing:.12em;color:var(--brand);font-weight:800;margin-bottom:8px}
+.rent-step h4{font-size:14px;margin-bottom:6px}
+.rent-step p{font-size:12px;color:var(--ink3);line-height:1.65}
+
+
+/* ============ 场景 ============ */
+.scene{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow-s);
+  transition:transform .25s,box-shadow .25s}
+.scene:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
+.scene .si{font-size:22px;line-height:1;margin-bottom:12px;display:block}
+.scene h3{font-size:15.5px;margin-bottom:7px}
+.scene p{font-size:13px;color:var(--ink3);line-height:1.75;margin-bottom:12px}
+.scene .rec{font-size:12.5px;color:var(--ink2);padding-top:11px;border-top:1px dashed var(--line)}
+.scene .rec b{color:var(--brand-d);font-weight:800}
+
+/* ============ 坑 ============ */
+.trap{display:grid;grid-template-columns:32px 1fr;gap:13px;padding:18px 20px;border-radius:var(--r);
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-s)}
+.trap .ti{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;
+  background:#fff4e8;color:#b45309;font-weight:900;font-size:13px}
+.trap h3{font-size:14.5px;margin-bottom:5px}
+.trap p{font-size:13px;color:var(--ink3);line-height:1.75}
+
+/* ============ FAQ ============ */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-s);
+  overflow:hidden;transition:border-color .2s}
+details[open]{border-color:#c9dcff;box-shadow:0 10px 28px rgba(13,92,240,.08)}
+summary{list-style:none;cursor:pointer;padding:17px 48px 17px 20px;font-size:14.5px;font-weight:700;
+  color:var(--ink);position:relative;line-height:1.6}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:19px;font-weight:600;color:var(--brand);transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{padding:0 20px 18px;font-size:13.5px;line-height:1.85;color:var(--ink3)}
+details p b{color:var(--ink2)}
+
+/* ============ 页脚 ============ */
+.ft{background:#07132b;color:#93a4be;padding:52px 0 28px;margin-top:0}
+.ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px;padding-bottom:32px;
+  border-bottom:1px solid rgba(255,255,255,.1)}
+.ft h4{font-size:12px;font-weight:800;letter-spacing:.14em;color:#cfdcf0;margin-bottom:14px}
+.ft p{font-size:12.5px;line-height:1.9;color:#8296b2}
+.ft .ft-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:#fff;font-weight:800;font-size:15px}
+.ft-links{display:grid;gap:8px}
+.ft-links a{font-size:12.5px;color:#93a4be}
+.ft-links a:hover{color:#fff}
+.ft-bottom{padding-top:20px;display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:#6b7e99}
+.ft-bottom span:last-child{margin-left:auto}
+
+/* 回到顶部 */
+.totop{position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:12px;border:none;
+  background:var(--ink);color:#fff;font-size:16px;cursor:pointer;display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:90;
+  box-shadow:0 12px 28px rgba(10,18,35,.28)}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand)}
+
+/* ============ 动效 ============ */
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1)}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .link::after{animation:none}
+  .lat .bar{animation:none}
+  *{transition-duration:.01ms!important}
+}
+
+/* ============ 响应式 ============ */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding:56px 0 66px}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .rent{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:980px){
+  .nav{display:none}
+  .burger{display:grid}
+  .hd-cta{display:none}
+  .hd.open .nav{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;
+    background:#fff;padding:10px 14px 16px;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 40px rgba(10,18,35,.12);gap:2px}
+  .hd.open .nav a{width:100%;padding:11px 12px}
+  .g3,.g2{grid-template-columns:1fr 1fr}
+  .vs{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}
+  .flow-row{grid-template-columns:1fr;gap:0}
+  .link{width:2px;height:34px;margin:0 auto;background:repeating-linear-gradient(180deg,#c3d3ea 0 6px,transparent 6px 12px)}
+  .link::after{display:none}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .wrap{padding:0 18px}
+  .sec{padding:54px 0}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:16px}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr 1fr}
+  .f-cols,.pick-cols{grid-template-columns:1fr}
+  .featured{padding:34px 20px 22px;border-radius:20px}
+  .ribbon{font-size:10.5px;padding:8px 14px 9px;border-radius:0 20px 0 14px}
+  .f-title h3{font-size:20px}
+  .f-cta{width:100%;margin-left:0;justify-content:center}
+  .rent{grid-template-columns:1fr 1fr}
+  .step{grid-template-columns:1fr;gap:12px}
+  .pick{padding:20px 18px}
+  .score{margin-left:0}
+  .ft-grid{grid-template-columns:1fr;gap:26px}
+  details p{font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ 导航 ============ -->
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a href="#top" class="logo" aria-label="返回顶部">
+      <span class="logo-mark">HK</span>
+      <span class="logo-txt">香港服务器评测<small>SERVER GUIDE 2027</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#why">为什么选香港</a>
+      <a href="#diff">VPS与云服务器</a>
+      <a href="#line">线路解析</a>
+      <a href="#picks">重点推荐</a>
+      <a href="#small">小型IDC清单</a>
+      <a href="#table">价格对比</a>
+      <a href="#guide">租用指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="hd-cta" href="#picks">看推荐结论 →</a>
+    <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>2027 版 · 20 家服务商横向评测 · 数据整理于 2026 年 12 月</span>
+      <h1>2027 年<br><span class="grad">香港服务器推荐</span><span class="h1-line2">香港 VPS / 云服务器租用指南</span></h1>
+      <p class="hero-lead">
+        中国香港是数据中心行业最发达、最完善的地区之一，香港也是亚太地区的网络枢纽节点，国际线路非常丰富，因此香港服务器非常适合作为想要做外贸型业务的企业建站的托管地；不仅如此，香港服务器在大陆的访问延迟仅为<strong>20–60ms</strong> ，而且还<strong>免 ICP 备案</strong>，真正的即开即用，加上充裕的国际出口带宽，
+        长期是国内企业出海、外贸网站的最佳选择。这篇指南按线路质量、硬件性能、稳定性与售后四个维度，
+        从几十家服务商里筛出真正值得长期租用的那几台，并说清哪些只适合练手。
+      </p>
+      <div class="hero-acts">
+        <a class="btn btn-primary" href="#picks">查看 2027 推荐榜单</a>
+        <a class="btn btn-ghost" href="#table">一键对比价格配置</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b>20 家</b><span>横向评测对比</span></div>
+        <div class="hstat"><b>8–18ms</b><span>华南典型延迟</span></div>
+        <div class="hstat"><b>免备案</b><span>分钟级上线</span></div>
+        <div class="hstat"><b>4 维</b><span>线路/性能/稳定/售后</span></div>
+      </div>
+    </div>
+
+    <aside class="panel reveal" aria-label="全球访问香港机房的延迟参考">
+      <div class="panel-top">
+        <h3>全球访问香港机房的典型延迟</h3>
+        <em>优化线路实测区间</em>
+      </div>
+      <div class="lat"><span class="city">深圳 / 广州</span><span class="track"><i class="bar" style="--w:6%"></i></span><span class="ms">8–18ms</span></div>
+      <div class="lat"><span class="city">上海 / 江浙</span><span class="track"><i class="bar" style="--w:13%"></i></span><span class="ms">25–40ms</span></div>
+      <div class="lat"><span class="city">北京 / 华北</span><span class="track"><i class="bar" style="--w:16%"></i></span><span class="ms">35–55ms</span></div>
+      <div class="lat"><span class="city">成都 / 西南</span><span class="track"><i class="bar" style="--w:19%"></i></span><span class="ms">40–70ms</span></div>
+      <div class="lat"><span class="city">美国洛杉矶</span><span class="track"><i class="bar" style="--w:39%"></i></span><span class="ms">130–200ms</span></div>
+      <div class="lat"><span class="city">欧洲/德国</span><span class="track"><i class="bar" style="--w:40%"></i></span><span class="ms">140–200ms</span></div>
+      <div class="lat"><span class="city">非洲/南非</span><span class="track"><i class="bar" style="--w:44%"></i></span><span class="ms">180–250ms</span></div>
+      <p class="panel-note">延迟受本地运营商与线路类型（CN2 GIA / 精品 BGP / 普通国际）影响较大，上表为优化线路的典型区间，实测以本地环境为准。</p>
+      <div class="mini-rank">
+        <h4>2027 综合评分 TOP 5</h4>
+        <div class="mini-row"><span class="rk">01</span><span class="nm">硅云 香港</span><span class="sc">9.5</span></div>
+        <div class="mini-row"><span class="rk">02</span><span class="nm">阿里云 香港</span><span class="sc">9.2</span></div>
+        <div class="mini-row"><span class="rk">03</span><span class="nm">腾讯云 香港</span><span class="sc">9.1</span></div>
+        <div class="mini-row"><span class="rk">04</span><span class="nm">DMIT 香港</span><span class="sc">9.1</span></div>
+        <div class="mini-row"><span class="rk">05</span><span class="nm">UCloud 香港</span><span class="sc">9.0</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 为什么选香港 ============ -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">WHY HONG KONG</span>
+      <h2>为什么香港服务器长期是国内站长的首选境外节点</h2>
+      <p>香港在“海外地区客户访问”与”中国内地访问“之间得到一个难得的平衡点：物理上贴着大陆骨干直连网，又有着众多海外知名网络运营商互联的线路，域名无需备案。这也是它十几年稳居外贸建站首选服务器的根本原因。</p>
+    </div>
+    <div class="grid g4">
+      <div class="card reveal"><span class="ico g">带</span><h3>国际带宽充裕</h3><p>同时具备优质海外出口，面向东南亚、欧美、非洲的访问质量同样出色，一台机器可兼顾国内与海外两个市场，不用做CDN，这是最大优势。</p></div>
+      <div class="card reveal"><span class="ico o">全</span><h3>配套生态完善</h3><p>快照、镜像、负载均衡、对象存储、CDN 一应俱全，宝塔、1Panel 面板一键安装，新手十分钟也能把站搭起来。</p></div>
+      <div class="card reveal"><span class="ico">免</span><h3>免备案，即开即用</h3><p>香港节点不属于大陆境内服务器，无需 ICP 备案，付款后几分钟即可开通上线，新项目验证不必再等 20 天审核。</p></div>
+      <div class="card reveal"><span class="ico">近</span><h3>地理近，延迟低</h3><p>香港直连大陆骨干网，华南普遍 10–20ms，全国大部分地区 50ms 内，体感接近国内机房，远优于美西与日本节点。</p></div>
+      <div class="card reveal"><span class="ico g">中</span><h3>中文服务与本地支付</h3><p>主流厂商提供中文工单、支付宝与微信付款，出了问题能找到人沟通，不必发英文邮件干等回复。</p></div>
+      <div class="card reveal"><span class="ico o">省</span><h3>计费灵活，试错成本低</h3><p>从 20 元级的轻量服务器到千元级独立服务器，包年、按月、按小时计费任选，多数支持随时销毁，先试再定。</p></div>
+      <div class="card reveal"><span class="ico d">线</span><h3>线路分级清晰</h3><p>CN2 GIA（精品 BGP）优于 CN2 GT，优于 BGP 优化，优于普通国际线路，从高端到廉价可按预算精准匹配。</p></div>
+      <div class="card reveal"><span class="ico d">活</span><h3>业务形态更灵活</h3><p>外贸独立站、跨境电商、API 服务、游戏出海、邮件系统等部署都更自由，但仍需遵守所在地法律法规与平台规则。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VPS vs 云服务器 ============ -->
+<section class="sec alt" id="diff">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">VPS OR CLOUD</span>
+      <h2>香港VPS 和香港云服务器，名字相近但架构差很远</h2>
+      <p>很多商家把两个名称混着用，实际上虚拟化架构、可靠性与弹性能力差别很大。选错了，后期很难补救。</p>
+    </div>
+    <div class="vs">
+      <div class="vs-card reveal">
+        <span class="tag">传统架构</span>
+        <h3>香港 VPS</h3>
+        <p>多基于单台物理机通过 KVM、OpenVZ 等虚拟化技术切分，资源归属于那一台母机。母机宕机或硬盘损坏，上面所有实例一起受影响，扩容也受母机剩余资源限制。</p>
+        <ul>
+          <li>价格更低，年付几十元的套餐并不少见</li>
+          <li>常见超售，晚高峰资源争抢明显</li>
+          <li>升降配往往需要停机迁移</li>
+          <li>备份多靠自行处理，容灾能力弱</li>
+        </ul>
+      </div>
+      <div class="vs-card cloud reveal">
+        <span class="tag">推荐 · 生产环境</span>
+        <h3>香港云服务器</h3>
+        <p>同样基于 KVM 切分，但通常构建在分布式集群之上，计算、存储、网络三层解耦。单台物理机故障时业务可自动漂移，数据多副本存放，可靠性高出一大截。代表云厂商有阿里云和硅云。</p>
+        <ul>
+          <li>支持在线快照与一键回滚</li>
+          <li>分钟级弹性升降配、在线热迁移</li>
+          <li>分布式三副本存储，单点故障不影响业务</li>
+          <li>普遍提供 SLA 可用性承诺与正规发票</li>
+        </ul>
+      </div>
+    </div>
+    <div class="warn-box reveal" style="background:linear-gradient(180deg,#f5f9ff,#fff);border-color:#cfe0ff">
+      <span class="wb-ico" style="background:#e2edff;color:#0a3cab">✓</span>
+      <div>
+        <h4 style="color:#0a3cab">买之前只看四个硬指标，不必纠结商家把它叫什么</h4>
+        <p style="color:#3d5170">市面上有名为 VPS 实为云架构的产品，也有叫云服务器却跑在单台母机上的。真正该确认的是下面四条，全部满足才算真云服务器。</p>
+        <div class="checkline" style="margin-top:12px">
+          <span class="chip"><span class="ck">✓</span>在线快照 + 一键回滚</span>
+          <span class="chip"><span class="ck">✓</span>SLA 可用性承诺</span>
+          <span class="chip"><span class="ck">✓</span>不停机升降配</span>
+          <span class="chip"><span class="ck">✓</span>分布式三副本存储</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 线路解析 ============ -->
+<section class="sec" id="line">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">NETWORK ROUTING</span>
+      <h2>香港VPS 线路怎么选：CN2 GIA、CN2 GT、BGP 全解析</h2>
+      <p>同样的香港机房，走不同线路，晚高峰的差距可能是一个天上一个地下。这是租用香港服务器时最该看懂的一项，也是价格差异的主要来源。</p>
+    </div>
+    <div class="grid g4">
+      <div class="tier t1 reveal">
+        <span class="lv">TIER 1</span>
+        <h3>CN2 GIA</h3>
+        <span class="sub">最优 · 全时段稳定</span>
+        <p>中国电信下一代承载网的最高级别，全程独立轻载链路。晚高峰几乎不丢包，电信、联通、移动三网表现都优秀。适合对延迟零容忍的生产业务，价格通常是普通线路的三到五倍。</p>
+      </div>
+      <div class="tier t2 reveal">
+        <span class="lv">TIER 2</span>
+        <h3>CN2 GT</h3>
+        <span class="sub">次优 · 性价比高</span>
+        <p>同样走 CN2 网络但为共享型，出口段在晚高峰会有一定拥堵与丢包。日常体验良好，价格比 GIA 便宜不少，是多数个人站长务实的选择。</p>
+      </div>
+      <div class="tier t3 reveal">
+        <span class="lv">TIER 3</span>
+        <h3>BGP 优化线路</h3>
+        <span class="sub">主流 · 三网均衡</span>
+        <p>通过多线 BGP 智能选路，电信、联通、移动各自走相对最优路径。整体稳定均衡，是主流香港云服务器的默认方案，价格适中，适合绝大多数建站场景。</p>
+      </div>
+      <div class="tier t4 reveal">
+        <span class="lv">TIER 4</span>
+        <h3>普通国际线路</h3>
+        <span class="sub">谨慎 · 晚高峰易堵</span>
+        <p>走公共国际出口，晚高峰拥堵严重，丢包率可能飙到 10% 以上，体感明显卡顿。仅建议用于海外业务、备份与开发测试等对大陆访问无要求的场景。</p>
+      </div>
+    </div>
+
+    <div class="flow reveal">
+      <div class="flow-title">香港服务器访问链路示意</div>
+      <div class="flow-row">
+        <div class="node">
+          <b>大陆访客</b>
+          <span>电信 / 联通 / 移动</span>
+          <span class="lat2">CN2 GIA 专线 · 8–50ms</span>
+        </div>
+        <div class="link"></div>
+        <div class="node">
+          <b>香港云服务器</b>
+          <span>香港机房节点 · T3+ 级</span>
+          <span class="lat2">国际出口 · 20–60ms</span>
+        </div>
+        <div class="link l2"></div>
+        <div class="node">
+          <b>海外访客</b>
+          <span>东南亚 / 欧美</span>
+          <span class="lat2">本地回程 · 低延迟接入</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 重点推荐 ============ -->
+<section class="sec alt" id="picks">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">TOP PICKS</span>
+      <h2>2027 年重点推荐：5 家值得企业长期租用的香港云服务器</h2>
+      <p>这一组是本文的核心结论。判断标准很明确：<strong>是否具备真正的云架构、是否有直连大陆的优质线路、能否提供正规发票与稳定售后</strong>。其余 15 家小型海外 IDC 放在下一节单独说明。</p>
+    </div>
+
+    <!-- 硅云 · 重点推荐 -->
+    <article class="featured reveal">
+      <span class="ribbon">综合 NO.1</span>
+      <div class="featured-in">
+        <div class="f-head">
+          <div class="f-logo">硅</div>
+          <div class="f-title">
+            <h3>硅云 香港云服务器</h3>
+            <div class="en">GYSTACK · gystack.com · 中立云厂商 · APNIC 会员</div>
+          </div>
+          <div class="f-badges">
+            <span class="f-badge gold">评测 9.5 / 10</span>
+            <span class="f-badge">只做香港云</span>
+            <span class="f-badge">三网直连</span>
+            <span class="f-badge">免备案</span>
+          </div>
+        </div>
+
+        <p class="f-desc">
+          硅云（GYStack）是少数把全部重心压在香港云资源上的<strong>中立云服务商</strong>，主打面向外贸与跨境建站的云算力。
+          其香港机房与阿里云香港机房同处一个 <strong>T3+ 级数据中心</strong>，自建精品 BGP 网络接入
+          <strong>CN2 GIA、移动 CMI、联通 CUG 三网直连线路与全球 BGP 线路</strong>：国内团队维护后台顺畅，海外客户打开前台也快，一台机器同时照顾两头。
+          硅云最新的 S4 系列标准型 香港云服务器 采用 Intel 至强铂金处理器配 ECC 内存与 <strong>Ceph 三副本 SSD 云盘</strong>，全系标配智能 WAF 防护；
+          <strong>不限月流量、新购与续费同价</strong> 这两条，对需要做三年五年长期预算的中小外贸团队尤其友好。
+          选购建议：带宽至少 3M 起步，图片较多的独立站直接上 2 核 4G 5M 及以上档位。
+        </p>
+
+        <div class="specs">
+          <div class="spec"><em>入门参考价</em><b>¥19 起 / 月</b></div>
+          <div class="spec"><em>香港线路</em><b>CN2 GIA + CMI + CUG 三网直连</b></div>
+          <div class="spec"><em>带宽区间</em><b>1 – 100M</b></div>
+          <div class="spec"><em>月流量</em><b>不限流量</b></div>
+          <div class="spec"><em>存储</em><b>Ceph 三副本 SSD 云盘</b></div>
+          <div class="spec"><em>防护</em><b>全系标配智能 WAF</b></div>
+          <div class="spec"><em>发票</em><b>增值税发票 / 企业对公</b></div>
+          <div class="spec"><em>续费政策</em><b>新购与续费同价</b></div>
+        </div>
+
+        <div class="f-cols">
+          <div class="f-col pro">
+            <h4>为什么排第一</h4>
+            <ul>
+              <li>专注香港云十余年，线路调优经验深，稳定性接近大厂水平</li>
+              <li>CN2 GIA / CMI / CUG 三网直连 + 全球 BGP 多线，晚高峰表现扎实</li>
+              <li>不限月流量，新购与续费同价，长期成本可预期</li>
+              <li>全系赠智能 WAF，可开企业正规发票，中文客服支持到位</li>
+              <li>中立厂商，不与客户的AI服务、建站、运营等业务构成竞争</li>
+            </ul>
+          </div>
+          <div class="f-col con">
+            <h4>需要接受的短板</h4>
+            <ul>
+              <li>只做香港云，需要多地部署时无法一站式解决</li>
+              <li>低价活动机型常限购，热门配置偶尔缺货</li>
+              <li>产品线相对精简，缺少大型 PaaS 生态</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="f-foot">
+          <div class="f-fit">🎯 适合：<b>外贸独立站、B2B 询盘站、企业品牌官网、需要国内后台维护的出海业务、游戏出海</b></div>
+          <a class="f-cta" href="https://www.gystack.com/" target="_blank" rel="noopener nofollow">前往硅云官网 →</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="picks">
+      <!-- 阿里云 -->
+      <article class="pick reveal">
+        <div class="pick-head">
+          <span class="pick-rk">02</span>
+          <div>
+            <div class="pick-name">阿里云 香港</div>
+            <div class="pick-en">ALIBABA CLOUD · aliyun.com</div>
+          </div>
+          <span class="score">9.2<i>/10</i></span>
+        </div>
+        <div class="chips">
+          <span class="tagchip b">企业级首选</span>
+          <span class="tagchip">精品 BGP / 普通 BGP</span>
+          <span class="tagchip">生态完整</span>
+          <span class="tagchip a">可开正规发票</span>
+        </div>
+        <p class="pick-desc">
+          亚太市场份额领先的云厂商，香港节点的网络优化能力极强，<strong>精品 BGP 线路</strong>能明显压低大陆访问延迟。
+          产品线从轻量应用到企业级 ECS 完整覆盖，可与 OSS、RDS、CDN 无缝打通，生态兼容性在同类里几乎没有对手。
+          其香港机房与硅云香港机房同处一个高标准数据中心，区别在于阿里云把普通 BGP 与精品 BGP 分开售卖，后者价格高出不少，下单前务必看清线路档位。
+          适合预算充足、看重合规与长期稳定性的中大型业务。
+        </p>
+        <div class="pick-cols">
+          <div class="pro"><h5>优势</h5><ul>
+            <li>稳定性与性能第一梯队，SLA 保障完善</li>
+            <li>精品 BGP 线路，大陆访问延迟表现优秀</li>
+            <li>OSS / RDS / CDN 生态无缝对接</li>
+            <li>合规性强，发票与合同流程规范</li>
+          </ul></div>
+          <div class="con"><h5>注意</h5><ul>
+            <li>精品 BGP 档位价格明显偏高，性价比不如硅云</li>
+            <li>低价活动款多为普通 BGP，晚高峰有波动</li>
+            <li>带宽多为峰值计费，跑满会产生额外费用</li>
+          </ul></div>
+        </div>
+        <div class="pick-foot">
+          <span class="fit">🎯 适合：<b>中大型电商、企业 OA、高并发 Web 应用、政企合规项目</b></span>
+          <a class="go" href="https://www.aliyun.com/product/ecs" target="_blank" rel="noopener nofollow">前往官网 →</a>
+        </div>
+      </article>
+
+      <!-- 腾讯云 -->
+      <article class="pick reveal">
+        <div class="pick-head">
+          <span class="pick-rk">03</span>
+          <div>
+            <div class="pick-name">腾讯云 香港</div>
+            <div class="pick-en">TENCENT CLOUD · cloud.tencent.com</div>
+          </div>
+          <span class="score">9.1<i>/10</i></span>
+        </div>
+        <div class="chips">
+          <span class="tagchip b">轻量首选</span>
+          <span class="tagchip">BGP 优化</span>
+          <span class="tagchip a">控制台易用</span>
+          <span class="tagchip">游戏出海</span>
+        </div>
+        <p class="pick-desc">
+          腾讯云香港节点的<strong>轻量应用服务器（Lighthouse）</strong>性价比极高，部分型号对带宽与流量限制较宽松，适合数据密集型中间件。
+          网络整体稳定、偶有波动，实测延迟低，速率大部分时间能贴近带宽上限，很适合跨境业务起步。
+          需要说明的是：它不支持单独选购直连内地专线，内地访问效果会随公网路由变化，线路无保障、后期可能被调整。
+          控制台友好、部署快，是开发者与中小企业的常用选择；标准型 CVM 价格更高，成本敏感时优先考虑轻量款。
+        </p>
+        <div class="pick-cols">
+          <div class="pro"><h5>优势</h5><ul>
+            <li>轻量款价格低，配置给得足</li>
+            <li>控制台易用，镜像与部署生态成熟</li>
+            <li>游戏出海、跨境 API 场景适配好</li>
+            <li>支持国内发票与正规合同</li>
+          </ul></div>
+          <div class="con"><h5>注意</h5><ul>
+            <li>不支持选配直连内地专线，内地访问偶有波动</li>
+            <li>标准型 CVM 价格偏高，超出轻量档预算</li>
+            <li>晚高峰路由变化时延迟抖动较明显</li>
+          </ul></div>
+        </div>
+        <div class="pick-foot">
+          <span class="fit">🎯 适合：<b>游戏出海、跨境 API 服务、中小型网站与小程序后端</b></span>
+          <a class="go" href="https://cloud.tencent.com/product/lighthouse" target="_blank" rel="noopener nofollow">前往官网 →</a>
+        </div>
+      </article>
+
+      <!-- UCloud -->
+      <article class="pick reveal">
+        <div class="pick-head">
+          <span class="pick-rk">04</span>
+          <div>
+            <div class="pick-name">UCloud 香港</div>
+            <div class="pick-en">UCLOUD · ucloud.cn</div>
+          </div>
+          <span class="score">9.0<i>/10</i></span>
+        </div>
+        <div class="chips">
+          <span class="tagchip b">中外均衡</span>
+          <span class="tagchip">BGP / CN2</span>
+          <span class="tagchip a">按小时计费</span>
+          <span class="tagchip">可放生产</span>
+        </div>
+        <p class="pick-desc">
+          优刻得（UCloud）的香港云服务器在<strong>中外双向访问</strong>上做得比较均衡，因此成为跨境电商独立站的热门选择：
+          国内团队访问后台流畅，海外客户打开前台同样快。快杰系列支持按小时计费并可随时升降配，对业务量波动大的项目很友好，
+          控制台与 API 文档在同类产品里属于清爽好用的那一档。整体定位介于大厂与小众商家之间：没有头部厂商那么高的品牌溢价，又比小商家多一分运维保障。
+          需要留意的是，此前促销价过低导致部分低价机型在香港机房被高频使用，晚高峰拥堵与丢包时有发生。
+        </p>
+        <div class="pick-cols">
+          <div class="pro"><h5>优势</h5><ul>
+            <li>香港节点成熟度高，中外双向访问均衡</li>
+            <li>支持按小时计费，随用随毁</li>
+            <li>控制台简洁，API 与自动化文档友好</li>
+            <li>支持灵活升降配，业务增长不必迁移</li>
+          </ul></div>
+          <div class="con"><h5>注意</h5><ul>
+            <li>品牌知名度略逊于头部大厂</li>
+            <li>超低价机型晚高峰较拥堵，丢包率偏高</li>
+            <li>业务范围越来越宽，中立性不如从前</li>
+          </ul></div>
+        </div>
+        <div class="pick-foot">
+          <span class="fit">🎯 适合：<b>跨境电商、需要中外双端访问速度的站点、可以放企业生产环境的业务</b></span>
+          <a class="go" href="https://www.ucloud.cn/" target="_blank" rel="noopener nofollow">前往官网 →</a>
+        </div>
+      </article>
+
+      <!-- DMIT -->
+      <article class="pick reveal">
+        <div class="pick-head">
+          <span class="pick-rk">05</span>
+          <div>
+            <div class="pick-name">DMIT 香港 <span class="pill">海外主体</span></div>
+            <div class="pick-en">DMIT · dmit.io</div>
+          </div>
+          <span class="score">9.1<i>/10</i></span>
+        </div>
+        <div class="chips">
+          <span class="tagchip b">低延迟专精</span>
+          <span class="tagchip">CN2 GIA / 普通 BGP</span>
+          <span class="tagchip w">不适合企业生产</span>
+          <span class="tagchip">流媒体 / 加速</span>
+        </div>
+        <p class="pick-desc">
+          如果你在意内地的访问延时和消费后是否能申请内地认可的发票，除了硅云与阿里云，DMIT 也是一个不错的选择。
+          它的香港机型走<strong>CN2 GIA 精品网</strong>，全程独立轻载链路，晚上八点到十一点的丢包率通常能压在 2% 以内，
+          这是普通国际线路完全做不到的水平。代价是价格通常是普通机型的三到五倍，热门套餐还常缺货。
+          它适合有明确低延迟需求的专项场景；但作为海外主体，无内地发票、无本地售后，<strong>不建议承载企业生产业务</strong>。
+        </p>
+        <div class="pick-cols">
+          <div class="pro"><h5>优势</h5><ul>
+            <li>CN2 GIA 线路，晚高峰丢包率低</li>
+            <li>IP 质量较好，国际访问与流媒体表现佳</li>
+            <li>可选高配硬件平台，IO 稳定</li>
+            <li>多档位 GIA 套餐，按需升级灵活</li>
+          </ul></div>
+          <div class="con"><h5>注意</h5><ul>
+            <li>高端机型带宽单价较高，普通机型线路一般</li>
+            <li>热门套餐常年缺货，开通需等</li>
+            <li>海外厂商，无内地发票，不适合企业业务</li>
+          </ul></div>
+        </div>
+        <div class="pick-foot">
+          <span class="fit">🎯 适合：<b>对延迟零容忍的业务、流媒体解锁、游戏加速中转；不适合企业生产环境</b></span>
+          <a class="go" href="https://www.dmit.io/" target="_blank" rel="noopener nofollow">前往官网 →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 小型 IDC ============ -->
+<section class="sec" id="small">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">BUDGET &amp; SMALL IDC</span>
+      <h2>另外 15 家：小型海外 IDC 的真实定位与适用边界</h2>
+      <p>恒创科技、衡天云、华纳云、狗云、野草云这些名字在站长圈很常见，价格也确实诱人。但它们大多注册在香港、新加坡或美国，
+        <strong>不具备中国大陆 IDC/ISP 资质</strong>，也不提供增值税发票——这决定了它们只能作为个人玩具，不能作为企业基础设施。</p>
+    </div>
+
+    <div class="warn-box reveal">
+      <span class="wb-ico">!</span>
+      <div>
+        <h4>先说清楚：这 15 家为什么不推荐给企业使用</h4>
+        <p>
+          共同特征是：运营主体大部分为境外（或香港）小型公司，部分为国内主体，硬件多为转售或旧机型，带宽多为共享且超售，售后主要靠工单与在线客服，
+          缺少 SLA 与赔付条款，部分商家广告投放远多于技术投入。
+          它们适合<strong>个人学习、脚本挂机、临时测试、异备与爬虫</strong>这类“丢了也不心疼”的用途；
+          企业官网、交易系统、客户数据、邮件主域等生产业务，请回到上一节的五家。
+        </p>
+      </div>
+    </div>
+
+    <div class="tbl-wrap reveal">
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:126px">服务商</th>
+              <th style="width:196px">运营主体</th>
+              <th style="width:100px">入门参考价</th>
+              <th style="width:170px">香港线路</th>
+              <th>主要短板 / 风险</th>
+              <th style="width:168px">建议用途</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="nm">JTTI</span><span class="sub2">jtti.cc</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">新加坡 JT TELECOM INTERNATIONAL PTE. LTD</span></td><td class="price">¥29</td><td>CN2 GIA 三网优化</td><td>800G 为双向计费流量，入门款 CPU 偏弱</td><td>东南亚方向轻量业务</td></tr>
+            <tr><td><span class="nm">亿速云</span><span class="sub2">yisu.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">国内主体，港区节点较早</span></td><td class="price">¥26</td><td>BGP 多线 + CN2 优化</td><td>活动价与续费价差异大，发票政策需下单前确认</td><td>中小外贸官网</td></tr>
+            <tr><td><span class="nm">恒创科技</span><span class="sub2">henghost.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">香港 SonderCloud Limited</span></td><td class="price">¥35</td><td>CN2 / BGP 双线</td><td>广告投放多、售价含推广成本；机房电力事故公告偏多；无内地发票</td><td>需独立 IP 的特殊端口业务</td></tr>
+            <tr><td><span class="nm">HostKVM</span><span class="sub2">hostkvm.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">香港九龙旺角注册，2013 年起运营</span></td><td class="price">¥85</td><td>HKCP 三网直连</td><td>流量双向计费，标称 350G 实际可传约一半；带宽为共享</td><td>有运维基础的个人站</td></tr>
+            <tr><td><span class="nm">狗云</span><span class="sub2">dogyun.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">国人团队，2019 年成立</span></td><td class="price">¥33</td><td>精品 / 优化 BGP</td><td>线路分三档，选错差距大；CPU 滥用有阶梯降频风控</td><td>开发测试、临时高并发</td></tr>
+            <tr><td><span class="nm">DIYVM</span><span class="sub2">diyvm.net</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">老牌商家，2009 年起运营</span></td><td class="price">¥50</td><td>CN2 优化</td><td>入门带宽仅 5M，图片与下载类吃力；实测仅电信走 CN2</td><td>多站点长期挂站</td></tr>
+            <tr><td><span class="nm">华纳云</span><span class="sub2">hncloud.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">香港 HNCloud</span></td><td class="price">¥28</td><td>CN2 / 海外高防</td><td>促销频繁、宣传多于实测；防护效果待验证；无发票</td><td>价格敏感的跨境业务</td></tr>
+            <tr><td><span class="nm">Vultr</span><span class="sub2">vultr.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">美国 Vultr Holdings</span></td><td class="price">¥43</td><td>国际 BGP</td><td>香港已非全量 CN2，IP 池混杂，内地访问质量波动大</td><td>海外业务、全球节点</td></tr>
+            <tr><td><span class="nm">野草云</span><span class="sub2">yecaoyun.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">香港 LucidaCloud Limited（APNIC / RIPE 会员）</span></td><td class="price">¥18</td><td>优质 / 精品 / 国际 BGP</td><td>晚高峰质量一般；25 端口默认封闭；防护宣传需核实</td><td>个人测试、免实名小站</td></tr>
+            <tr><td><span class="nm">LightNode</span><span class="sub2">lightnode.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">海外主体，体量较小</span></td><td class="price">¥55</td><td>BGP / CN2</td><td>长期稳定性待检验，售后仅工单与邮件</td><td>短期项目、压测</td></tr>
+            <tr><td><span class="nm">Hostinger</span><span class="sub2">hostinger.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">立陶宛 Hostinger</span></td><td class="price">¥29</td><td>国际 BGP</td><td>内地走普通国际线路，晚高峰波动；低价为首期长约价，续费涨幅大</td><td>个人博客、静态站</td></tr>
+            <tr><td><span class="nm">衡天云</span><span class="sub2">htstack.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">恒创科技旗下低端子品牌</span></td><td class="price">¥12</td><td>BGP 优化</td><td>硬件相对老旧、故障率高于一线厂商；资源配额紧凑</td><td>学习练手、脚本挂机</td></tr>
+            <tr><td><span class="nm">RakSmart</span><span class="sub2">raksmart.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">美国 RakSmart</span></td><td class="price">¥25</td><td>精品 CN2 / 国际 BGP</td><td>国际 BGP 款实测三网平均约 200ms；入门为 HDD 硬盘</td><td>海外站群、轻量站点</td></tr>
+            <tr><td><span class="nm">菠萝云</span><span class="sub2">boluoyun.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">国内 IDC，2017 年起运营</span></td><td class="price">¥89</td><td>CN2 GIA / 三网直连</td><td>官网仅公示营业执照，资质信息少；独享带宽需单独确认</td><td>视频点播、下载站</td></tr>
+            <tr><td><span class="nm">HostYun</span><span class="sub2">hostyun.com</span></td><td><span class="sub2" style="font-size:12px;color:#2b3850">低价商家，运营十二年</span></td><td class="price">¥20</td><td>CN2 优化</td><td>全系无 DDoS 防护，被攻击直接封 IP；共享带宽、无自动备份</td><td>探针、爬虫、异地备份</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tnote">
+        * 价格为 2026 年 12 月整理的入门款参考起价，随活动波动，最终以商家官网实时报价为准。主体信息与短板整理自公开资料与第三方实测，仅供参考，下单前请自行核实资质、发票与退款政策。
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:18px">
+      <div class="card reveal"><span class="ico o">账</span><h3>一张发票，往往就是分水岭</h3><p>企业采购服务器需要增值税发票入账。五家重点厂商里除了DMIT均可开票走对公；而多数小型海外 IDC 只能提供收据或第三方代开，财务上过不去，这也是它们进不了企业采购清单的最直接原因。</p></div>
+      <div class="card reveal"><span class="ico d">责</span><h3>出故障时，找得到人比便宜重要</h3><p>小型 IDC 的售后多为一两人值班的工单队列。机房断电、硬盘损坏、IP 被封这类事故一旦发生，恢复时间取决于对方是否在线。生产业务停一小时的损失，通常远超一年的机器差价。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 对比表 ============ -->
+<section class="sec alt" id="table">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">PRICE &amp; SPEC</span>
+      <h2>香港VPS / 云服务器价格配置对比表</h2>
+      <p>20 家服务商的关键参数放在一张表里。支持按类型筛选与按价格、评分排序，方便直接横向比价。</p>
+    </div>
+
+    <div class="tbl-wrap reveal">
+      <div class="tbar">
+        <span class="lbl">筛选</span>
+        <button class="fbtn on" data-filter="all" type="button">全部 20</button>
+        <button class="fbtn" data-filter="ent" type="button">企业级云厂商</button>
+        <button class="fbtn" data-filter="premium" type="button">精品线路</button>
+        <button class="fbtn" data-filter="small" type="button">小型海外 IDC</button>
+      </div>
+      <div class="tbar">
+        <span class="lbl">排序</span>
+        <button class="fbtn on" data-sort="rank" type="button">综合推荐</button>
+        <button class="fbtn" data-sort="asc" type="button">价格从低到高</button>
+        <button class="fbtn" data-sort="desc" type="button">价格从高到低</button>
+        <button class="fbtn" data-sort="score" type="button">评分优先</button>
+        <span class="cnt">当前显示 <b id="cmpCount">20</b> 家</span>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:52px">#</th>
+              <th style="width:170px">服务商</th>
+              <th style="width:120px">定位</th>
+              <th style="width:96px">入门参考价</th>
+              <th style="width:186px">香港线路</th>
+              <th style="width:104px">带宽</th>
+              <th style="width:190px">付款方式</th>
+              <th style="width:70px">评分</th>
+            </tr>
+          </thead>
+          <tbody id="cmpBody">
+            <tr data-type="ent" data-price="19" data-score="9.5" data-rank="1"><td class="num">01</td><td><span class="nm">硅云 香港</span><span class="sub2">GYStack</span></td><td><span class="sbadge a">中立云</span><span class="sbadge c">精品线路</span></td><td class="price">¥19</td><td>CN2 GIA + CMI + CUG 三网直连</td><td>1–100M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.5</td></tr>
+            <tr data-type="ent" data-price="24" data-score="9.2" data-rank="2"><td class="num">02</td><td><span class="nm">阿里云 香港</span><span class="sub2">Alibaba Cloud</span></td><td><span class="sbadge b">大厂生态</span><span class="sbadge c">精品线路</span></td><td class="price">¥24</td><td>精品 BGP / 普通 BGP</td><td>30M 峰值</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.2</td></tr>
+            <tr data-type="ent" data-price="28" data-score="9.1" data-rank="3"><td class="num">03</td><td><span class="nm">腾讯云 香港</span><span class="sub2">Tencent Cloud</span></td><td><span class="sbadge b">轻量首选</span></td><td class="price">¥28</td><td>BGP 优化</td><td>30M 峰值</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.1</td></tr>
+            <tr data-type="premium" data-price="56" data-score="9.1" data-rank="4"><td class="num">04</td><td><span class="nm">DMIT 香港</span><span class="sub2">dmit.io</span></td><td><span class="sbadge c">精品线路</span></td><td class="price">¥56</td><td>CN2 GIA / 普通 BGP</td><td>30–100M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">9.1</td></tr>
+            <tr data-type="ent" data-price="30" data-score="9.0" data-rank="5"><td class="num">05</td><td><span class="nm">UCloud 香港</span><span class="sub2">优刻得</span></td><td><span class="sbadge b">中外均衡</span></td><td class="price">¥30</td><td>BGP / CN2</td><td>30M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.0</td></tr>
+            <tr data-type="small" data-price="29" data-score="8.6" data-rank="6"><td class="num">06</td><td><span class="nm">JTTI 香港</span><span class="sub2">jtti.cc</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥29</td><td>CN2 GIA 三网优化</td><td>200M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">8.6</td></tr>
+            <tr data-type="small" data-price="26" data-score="8.5" data-rank="7"><td class="num">07</td><td><span class="nm">亿速云 香港</span><span class="sub2">yisu.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥26</td><td>BGP / CN2</td><td>5–30M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">8.5</td></tr>
+            <tr data-type="small" data-price="35" data-score="8.3" data-rank="8"><td class="num">08</td><td><span class="nm">恒创科技 香港</span><span class="sub2">SonderCloud</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥35</td><td>CN2 / BGP</td><td>1–50M</td><td>支付宝 / 微信 / 信用卡</td><td class="num" style="font-weight:800">8.3</td></tr>
+            <tr data-type="small" data-price="85" data-score="8.2" data-rank="9"><td class="num">09</td><td><span class="nm">HostKVM 香港</span><span class="sub2">hostkvm.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥85</td><td>CN2 三网直连</td><td>50M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">8.2</td></tr>
+            <tr data-type="small" data-price="33" data-score="8.1" data-rank="10"><td class="num">10</td><td><span class="nm">狗云 香港</span><span class="sub2">dogyun.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥33</td><td>精品 / 优化 BGP</td><td>30M</td><td>支付宝 / 微信 / 余额</td><td class="num" style="font-weight:800">8.1</td></tr>
+            <tr data-type="small" data-price="50" data-score="8.0" data-rank="11"><td class="num">11</td><td><span class="nm">DIYVM 香港</span><span class="sub2">diyvm.net</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥50</td><td>CN2 优化</td><td>5M</td><td>支付宝 / 微信 / PayPal</td><td class="num" style="font-weight:800">8.0</td></tr>
+            <tr data-type="small" data-price="28" data-score="8.0" data-rank="12"><td class="num">12</td><td><span class="nm">华纳云 香港</span><span class="sub2">HNCloud</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥28</td><td>CN2 / 海外高防</td><td>5–30M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">8.0</td></tr>
+            <tr data-type="small" data-price="43" data-score="7.8" data-rank="13"><td class="num">13</td><td><span class="nm">Vultr 香港</span><span class="sub2">vultr.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥43</td><td>BGP 国际</td><td>1G 端口</td><td>信用卡 / PayPal / 支付宝</td><td class="num" style="font-weight:800">7.8</td></tr>
+            <tr data-type="small" data-price="18" data-score="7.6" data-rank="14"><td class="num">14</td><td><span class="nm">野草云 香港</span><span class="sub2">LucidaCloud</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥18</td><td>优质 / 精品 BGP</td><td>1–30M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">7.6</td></tr>
+            <tr data-type="small" data-price="55" data-score="7.5" data-rank="15"><td class="num">15</td><td><span class="nm">LightNode 香港</span><span class="sub2">lightnode.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥55</td><td>BGP / CN2</td><td>200M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">7.5</td></tr>
+            <tr data-type="small" data-price="29" data-score="7.4" data-rank="16"><td class="num">16</td><td><span class="nm">Hostinger 香港</span><span class="sub2">hostinger.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥29</td><td>BGP 国际</td><td>1G 端口</td><td>信用卡 / PayPal / 支付宝</td><td class="num" style="font-weight:800">7.4</td></tr>
+            <tr data-type="small" data-price="12" data-score="7.2" data-rank="17"><td class="num">17</td><td><span class="nm">衡天云 香港</span><span class="sub2">htstack.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥12</td><td>BGP 优化</td><td>3–10M</td><td>支付宝 / 微信</td><td class="num" style="font-weight:800">7.2</td></tr>
+            <tr data-type="small" data-price="25" data-score="7.7" data-rank="18"><td class="num">18</td><td><span class="nm">RakSmart 香港</span><span class="sub2">raksmart.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥25</td><td>精品 CN2 / 国际 BGP</td><td>5M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">7.7</td></tr>
+            <tr data-type="small" data-price="89" data-score="7.9" data-rank="19"><td class="num">19</td><td><span class="nm">菠萝云 香港</span><span class="sub2">boluoyun.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥89</td><td>CN2 GIA / 三网直连</td><td>10–100M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">7.9</td></tr>
+            <tr data-type="small" data-price="20" data-score="7.3" data-rank="20"><td class="num">20</td><td><span class="nm">HostYun 香港</span><span class="sub2">hostyun.com</span></td><td><span class="sbadge d">小型 IDC</span></td><td class="price">¥20</td><td>CN2 优化</td><td>50M</td><td>支付宝 / 微信 / PayPal</td><td class="num" style="font-weight:800">7.3</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tnote">
+        * 表内价格为入门款参考起价，实际以官网实时报价为准；外币按 1 美元 ≈ 6.7 元折算排序。评分综合线路质量、稳定性、售后服务与性价比，属主观评测，仅作参考。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 选购指南 ============ -->
+<section class="sec" id="guide">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">BUYING GUIDE</span>
+      <h2>香港服务器租用指南：五步挑到不踩坑的机器</h2>
+      <p>按这个顺序走，基本能避开九成常见陷阱。每一步都对应一个真实的付费决策，不要跳步。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-n">01</span>
+        <div>
+          <h3>先明确用途，再谈配置</h3>
+          <p>个人博客 1 核 1G 足够（推荐2G起步，否则MySQL得用低版本）；外贸多站点建议 2 核 4G 起；视频与下载类重点看流量包而不是 CPU；数据库与高并发应用优先看内存和磁盘 IO，<b>SSD 是底线</b>。企业还要额外确认能否开票、有无合同与 SLA。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">02</span>
+        <div>
+          <h3>看懂线路类型，再谈价格</h3>
+          <p>CN2 GIA 直连最快最稳也最贵（电信称 CN2、移动称 CMI、联通称 CUG，很多厂商统称“三网直连”）；CN2 GT 晚高峰略有波动；BGP 优化线路性价比高；<b>只标“国际线路”的要慎选</b>，晚高峰容易丢包。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">03</span>
+        <div>
+          <h3>分清带宽、流量与端口</h3>
+          <p>30M 带宽和 1TB 流量是两回事。香港机器带宽普遍在 1–30M，务必确认是否限速、超出流量如何计费、是否双向计费。<b>香港直连内地带宽成本高，遇到“低价大带宽直连”要多留一分警惕。</b></p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">04</span>
+        <div>
+          <h3>确认 IP 与关键端口策略</h3>
+          <p>问清是否提供独立公网 IP、25 邮件端口能否申请开放、是否支持更换 IP、是否支持在线快照。企业用途还要确认存储是否多副本、能否开增值税发票——这些后期几乎无法补救。</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <span class="step-n">05</span>
+        <div>
+          <h3>先月付压测，再考虑年付</h3>
+          <p>除头部云厂商外，对任何新商家一律先月付：用 ping 与 traceroute 看路由走向，在晚高峰（20:00–23:00）跑一轮下载与并发测试，确认稳定后再年付拿折扣。年付省下的钱，不该以跑路风险为代价。</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="margin:44px 0 6px;font-size:19px">香港服务器租用流程：从下单到上线</h3>
+    <p class="reveal" style="font-size:14px;color:var(--ink3);max-width:60em">正规厂商的全流程通常在 30 分钟内完成，其中大部分时间花在实名与支付环节。</p>
+    <div class="rent">
+      <div class="rent-step reveal"><b>STEP 1</b><h4>确认用途与合规</h4><p>梳理站点类型、访问人群与数据敏感度，确认无需 ICP 备案但需遵守当地法规。</p></div>
+      <div class="rent-step reveal"><b>STEP 2</b><h4>选定线路与机房</h4><p>按大陆访客占比选择三网直连或 BGP 优化档位，企业优先 T3+ 级机房。</p></div>
+      <div class="rent-step reveal"><b>STEP 3</b><h4>确定配置与计费</h4><p>按 CPU、内存、带宽、系统盘逐项选配，业务波动大可先选按月或按小时。</p></div>
+      <div class="rent-step reveal"><b>STEP 4</b><h4>实名、付款与开票</h4><p>企业认证走对公转账并申请增值税发票，个人可用支付宝或微信。</p></div>
+      <div class="rent-step reveal"><b>STEP 5</b><h4>部署、备份与监控</h4><p>装面板与 SSL，开启自动快照，配置监控告警，并把数据异地备份一份。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 场景 ============ -->
+<section class="sec alt" id="scene">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">BY SCENARIO</span>
+      <h2>不同需求怎么选：直接对号入座</h2>
+      <p>不想研究参数，就按实际场景选。下面六种是最常见的租用动机，对应的结论也最明确。</p>
+    </div>
+    <div class="grid g3">
+      <div class="scene reveal"><span class="si">🏢</span><h3>企业官网 / 品牌站</h3><p>要稳定、要售后、能开发票、可平滑扩容。别为省几十块，让官网三天两头打不开。</p><div class="rec">→ 推荐：<b>硅云 / 阿里云 / 腾讯云</b></div></div>
+      <div class="scene reveal"><span class="si">🛒</span><h3>跨境电商独立站</h3><p>面向海外客户，重点看国际出口质量与 uptime；WordPress + WooCommerce 部署成熟，国内后台维护也要顺畅。</p><div class="rec">→ 推荐：<b>硅云 / 阿里云 / UCloud</b></div></div>
+      <div class="scene reveal"><span class="si">👨‍💻</span><h3>开发测试 / 学习练手</h3><p>要便宜、能随时重装、按小时计费可随时销毁，配置不用高，能跑 Docker 就够。</p><div class="rec">→ 推荐：<b>狗云 / LightNode / 衡天云</b></div></div>
+      <div class="scene reveal"><span class="si">🎬</span><h3>影音 / 流媒体解锁</h3><p>看 IP 纯净度与带宽质量。各平台对机房 IP 的识别策略会变，购买前建议确认能否试用。</p><div class="rec">→ 推荐：<b>DMIT / HostKVM / 菠萝云</b></div></div>
+      <div class="scene reveal"><span class="si">🎮</span><h3>游戏联机 / 加速中转</h3><p>延迟与丢包率是唯一指标，必须 CN2 GIA 或精品三网直连，内存建议 2G 起，注意流量限制。</p><div class="rec">→ 推荐：<b>DMIT / 硅云 / 腾讯云</b></div></div>
+      <div class="scene reveal"><span class="si">💰</span><h3>极致低预算</h3><p>一年几十块也有，但要接受超售、晚高峰波动、售后靠工单。适合挂探针、跑脚本，别放生产业务。</p><div class="rec">→ 推荐：<b>HostYun / 野草云 / 衡天云</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 六个坑 ============ -->
+<section class="sec" id="traps">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">PITFALLS</span>
+      <h2>租用香港服务器最容易踩的 6 个坑</h2>
+      <p>这些坑的共同点是：下单时看不出来，出问题时已经很贵。</p>
+    </div>
+    <div class="grid g2">
+      <div class="trap reveal"><span class="ti">1</span><div><h3>把“高带宽”当成“高速”</h3><p>很多大带宽套餐附带流量限制且实为共享，晚高峰照样卡。香港直连内地的带宽成本很高，遇到异常便宜的大带宽，先问清是独享还是共享、是否双向计费。</p></div></div>
+      <div class="trap reveal"><span class="ti">2</span><div><h3>用共享 IP 承载重要业务</h3><p>同 IP 的邻居违规可能导致整段受影响。重要业务务必选择独立 IP，建站尽量选企业级厂商，别让别人的行为决定你的可用性。</p></div></div>
+      <div class="trap reveal"><span class="ti">3</span><div><h3>被年付折扣套住</h3><p>新商家年付打折很猛，但跑路风险同样真实。建议先月付观察一到两个月，确认线路与售后都靠谱，再谈年付。</p></div></div>
+      <div class="trap reveal"><span class="ti">4</span><div><h3>忽视数据备份</h3><p>再大的厂商也可能出故障。务必开启自动快照，并把数据异地同步一份到对象存储或本地，别把唯一副本放在同一台机器上。</p></div></div>
+      <div class="trap reveal"><span class="ti">5</span><div><h3>忘了 25 端口默认封闭</h3><p>自建邮件服务器需要开放 25 端口，而它默认是封的。购买前必须确认商家是否支持申请解封，部分厂商需提交材料或缴纳押金。</p></div></div>
+      <div class="trap reveal"><span class="ti">6</span><div><h3>忽略合规与资质</h3><p>请在中国大陆及香港相关法律法规允许的范围内使用；企业采购前确认对方主体资质、合同条款与发票类型，避免财务与合规两头卡住。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">FAQ</span>
+      <h2>香港VPS 与香港云服务器常见问题</h2>
+      <p>把新手最常问的几个问题集中放在这里，看完基本可以下单。</p>
+    </div>
+    <div class="faq">
+      <details class="reveal">
+        <summary>香港服务器需要备案吗？</summary>
+        <p>不需要。香港 VPS 与香港云服务器都不属于中国大陆境内节点，无需 ICP 备案，域名解析后即可访问。要注意的是：<b>备案看的是服务器物理位置，不是域名注册地</b>。服务器放在大陆、只是域名在香港注册商手里，依然必须备案。</p>
+      </details>
+      <details class="reveal">
+        <summary>香港VPS 和香港云服务器到底有什么区别？</summary>
+        <p>传统香港 VPS 由单台物理机虚拟化切分而来，母机出问题所有实例一起受影响；香港云服务器基于分布式集群，存储多副本、故障可自动迁移，更便于在线升降配与快照回滚。价格上 VPS 通常更便宜，但生产业务建议优先选云服务器。硅云、阿里云、腾讯云、UCloud 均明确为云服务器架构，其余商家需要自己问清楚。</p>
+      </details>
+      <details class="reveal">
+        <summary>CN2 GIA 和普通线路的差距有多大？</summary>
+        <p>内地访问香港要快且稳，一定要选有直连内地线路的机器。CN2 指中国电信直连（GIA 是其中的高端精品专线），CMI 为中国移动直连，CUG 为中国联通直连，很多厂商直接用“三网直连”统称。<b>有无直连，白天几乎看不出差别，差在晚高峰（20:00–23:00）</b>：普通国际线路此时丢包率可能飙到 10%–30%，页面明显卡顿；CN2 GIA 全程走独立轻载链路，丢包通常能控制在 1% 以内。代价是价格贵三到五倍。</p>
+      </details>
+      <details class="reveal">
+        <summary>1 核 1G 的香港VPS 能干什么？</summary>
+        <p>跑一个日访问几百 IP 的 WordPress 博客、一个静态官网、一个小型 API 服务或当开发测试机都没问题。装上面板与缓存插件后，1 核 1G 的实际承载能力比很多人想的强。但如果同时跑 MySQL、Redis 与多个站点，还是建议 2 核 2G 起步。</p>
+      </details>
+      <details class="reveal">
+        <summary>香港服务器哪个牌子好？</summary>
+        <p>没有绝对最好，只有最合适。<b>外贸建站与企业官网首选硅云</b>，线路与售后都稳、能开票续费同价；预算充足、看重生态与合规选阿里云；轻量与开发者场景选腾讯云；中外双向访问选 UCloud；只追求极致延迟、能接受海外主体，再看 DMIT。参考本文的推荐榜单按场景筛选更高效。</p>
+      </details>
+      <details class="reveal">
+        <summary>便宜的香港VPS 能买吗？</summary>
+        <p>能买，但要清楚代价。十几元一个月的机器通常伴随超售、晚高峰波动、售后仅靠工单。适合挂探针、跑脚本、做异地备份等非关键用途，不建议承载商业站点。另有两点务必记住：<b>先月付压测</b>，以及<b>跑路风险永远存在</b>。</p>
+      </details>
+      <details class="reveal">
+        <summary>香港服务器会被墙吗？</summary>
+        <p>香港机房本身不存在被墙的问题。但如果用于违规用途，或所在 IP 段被邻居大量滥用，该 IP 仍可能在大陆访问受限。降低风险最有效的两个办法是：使用独立 IP、合规运营。部分商家支持付费更换 IP。</p>
+      </details>
+      <details class="reveal">
+        <summary>香港云服务器适合做跨境电商吗？</summary>
+        <p>很适合。香港节点对国内运营团队与国际客户都有不错的访问速度，一台机器同时照顾后台管理与前台展示，且免备案可快速上线。建议选择中外双向访问均衡的机型，如硅云、阿里云、UCloud，并搭配 CDN 进一步提升海外打开速度。</p>
+      </details>
+      <details class="reveal">
+        <summary>担心云厂商顺手做了和我一样的业务？</summary>
+        <p>通常不必担心，大厂商一般不会这么做。但如果你的业务本身是企业建站或代运营，客户可能会介意你的基础设施供应商同时对外提供同类服务，此时可以考虑中立云厂商，比如硅云。中立性意味着它只卖算力，不与客户抢生意。</p>
+      </details>
+      <details class="reveal">
+        <summary>支持支付宝、微信付款吗？</summary>
+        <p>硅云、阿里云、腾讯云、UCloud、亿速云等国内背景商家都支持支付宝、微信与企业对公转账；DMIT、恒创科技、LightNode、RakSmart、衡天云、Vultr 等海外商家也接入了支付宝或 PayPal。少数小商家仅支持 PayPal 或信用卡，下单前先确认付款方式，避免付不了款。</p>
+      </details>
+      <details class="reveal">
+        <summary>买了之后不满意能退款吗？</summary>
+        <p>按小时或按月计费的云服务（如狗云弹性云、LightNode、野草云月付）通常销毁即停止计费，可随时停用，但单价高于包年包月。包年包月的机器多数不支持无理由退款；硅云、阿里云、RakSmart、HostYun 等提供了一定时间的退款保障，部分厂商对余额充值也允许原路退回。<b>具体以各商家服务协议为准。</b></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-brand"><span class="logo-mark">HK</span>香港服务器评测 · 2027</div>
+        <p>本页聚焦香港 VPS 与香港云服务器的横向评测与租用指南：大陆访问平均延迟 20–60ms，免 ICP 备案，同时拥有充裕的国际出口带宽。内容按线路质量、价格配置、稳定性与售后服务四个维度整理，帮助读者从几十家服务商中筛出真正值得长期租用的那几台。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <div class="ft-links">
+          <a href="#picks">重点推荐（硅云 / 阿里云 / 腾讯云 / UCloud / DMIT）</a>
+          <a href="#small">15 家小型海外 IDC 清单</a>
+          <a href="#table">价格与配置对比表</a>
+          <a href="#guide">租用指南与流程</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </div>
+      <div>
+        <h4>数据与免责声明</h4>
+        <p>价格与配置整理于 2017 年 1 月，均随活动波动，最终以商家官网实时报价为准。评分与排名为主观评测结果，不构成购买建议，也不构成对任何商家服务质量的担保。请在中国大陆及香港相关法律法规允许的范围内使用服务器。</p>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2027 香港服务器推荐 · 香港VPS云服务器租用指南</span>
+      <span>最后更新：2027-01-01</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  'use strict';
+
+  document.documentElement.classList.add('js');
+  var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
+  var $$ = function (sel, ctx) {
+    return Array.prototype.slice.call((ctx || document).querySelectorAll(sel));
+  };
+
+  /* ---------- 1. 顶部阅读进度 + 回到顶部 ---------- */
+  var progress = $('#progress');
+  var totop = $('#totop');
+  var ticking = false;
+
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      var doc = document.documentElement;
+      var top = window.pageYOffset || doc.scrollTop || 0;
+      var max = (doc.scrollHeight - doc.clientHeight) || 1;
+      if (progress) progress.style.width = Math.min(100, (top / max) * 100) + '%';
+      if (totop) totop.classList.toggle('show', top > 620);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  if (totop) {
+    totop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* ---------- 2. 移动端菜单 ---------- */
+  var hd = $('#hd');
+  var burger = $('#burger');
+  if (burger && hd) {
+    burger.addEventListener('click', function () {
+      var open = hd.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    $$('#nav a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        hd.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---------- 3. 滚动进入动画 ---------- */
+  var reveals = $$('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+    reveals.forEach(function (el, i) {
+      var siblings = el.parentElement ? $$('.reveal', el.parentElement) : [];
+      var idx = siblings.indexOf(el);
+      if (idx > 0) el.style.transitionDelay = Math.min(idx, 6) * 55 + 'ms';
+      io.observe(el);
+    });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+
+
+  /* ---------- 4. FAQ 手风琴（同时只展开一项） ---------- */
+  var faqs = $$('.faq details');
+  faqs.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      faqs.forEach(function (other) {
+        if (other !== d) other.open = false;
+      });
+    });
+  });
+
+  /* ---------- 5. 对比表筛选与排序 ---------- */
+  var tbody = $('#cmpBody');
+  if (tbody) {
+    var rows = $$('tr', tbody);
+    var original = rows.slice();
+    var currentFilter = 'all';
+    var currentSort = 'rank';
+    var countEl = $('#cmpCount');
+
+    function applyFilter() {
+      var visible = 0;
+      rows.forEach(function (r) {
+        var type = r.getAttribute('data-type');
+        var show = currentFilter === 'all' || currentFilter === type;
+        r.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      if (countEl) countEl.textContent = String(visible);
+    }
+
+    function applySort() {
+      var sorted = original.slice();
+      if (currentSort === 'asc') {
+        sorted.sort(function (a, b) {
+          return parseFloat(a.getAttribute('data-price')) - parseFloat(b.getAttribute('data-price'));
+        });
+      } else if (currentSort === 'desc') {
+        sorted.sort(function (a, b) {
+          return parseFloat(b.getAttribute('data-price')) - parseFloat(a.getAttribute('data-price'));
+        });
+      } else if (currentSort === 'score') {
+        sorted.sort(function (a, b) {
+          return parseFloat(b.getAttribute('data-score')) - parseFloat(a.getAttribute('data-score'));
+        });
+      } else {
+        sorted.sort(function (a, b) {
+          return parseFloat(a.getAttribute('data-rank')) - parseFloat(b.getAttribute('data-rank'));
+        });
+      }
+      var frag = document.createDocumentFragment();
+      sorted.forEach(function (r) { frag.appendChild(r); });
+      tbody.appendChild(frag);
+    }
+
+    $$('.fbtn[data-filter]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        $$('.fbtn[data-filter]').forEach(function (b) { b.classList.remove('on'); });
+        btn.classList.add('on');
+        currentFilter = btn.getAttribute('data-filter');
+        applyFilter();
+      });
+    });
+
+    $$('.fbtn[data-sort]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        $$('.fbtn[data-sort]').forEach(function (b) { b.classList.remove('on'); });
+        btn.classList.add('on');
+        currentSort = btn.getAttribute('data-sort');
+        applySort();
+        applyFilter();
+      });
+    });
+
+    applyFilter();
+  }
+
+  /* ---------- 6. 导航高亮 ---------- */
+  var navLinks = $$('#nav a');
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  });
+  var navTicking = false;
+
+  function spy() {
+    if (navTicking) return;
+    navTicking = true;
+    window.requestAnimationFrame(function () {
+      var pos = (window.pageYOffset || 0) + 130;
+      var active = -1;
+      sections.forEach(function (sec, i) {
+        if (sec && sec.offsetTop <= pos) active = i;
+      });
+      navLinks.forEach(function (a, i) {
+        a.classList.toggle('on', i === active);
+      });
+      navTicking = false;
+    });
+  }
+  window.addEventListener('scroll', spy, { passive: true });
+  spy();
+})();
+</script>
+
+</body>
+</html>
