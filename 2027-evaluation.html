@@ -1044,8 +1044,8 @@ html.js .reveal.in{opacity:1;transform:none}
             </tr>
           </thead>
           <tbody id="cmpBody">
-            <tr data-type="ent" data-price="19" data-score="9.5" data-rank="1"><td class="num">01</td><td><span class="nm">硅云 香港</span><span class="sub2">GYStack</span></td><td><span class="sbadge a">中立云</span><span class="sbadge c">精品线路</span></td><td class="price">¥19</td><td>CN2 GIA + CMI + CUG 三网直连</td><td>1–100M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.5</td></tr>
-            <tr data-type="ent" data-price="24" data-score="9.2" data-rank="2"><td class="num">02</td><td><span class="nm">阿里云 香港</span><span class="sub2">Alibaba Cloud</span></td><td><span class="sbadge b">大厂生态</span><span class="sbadge c">精品线路</span></td><td class="price">¥24</td><td>精品 BGP / 普通 BGP</td><td>30M 峰值</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.2</td></tr>
+            <tr data-type="ent,premium" data-price="19" data-score="9.5" data-rank="1"><td class="num">01</td><td><span class="nm">硅云 香港</span><span class="sub2">GYStack</span></td><td><span class="sbadge a">中立云</span><span class="sbadge c">精品线路</span></td><td class="price">¥19</td><td>CN2 GIA + CMI + CUG 三网直连</td><td>1–100M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.5</td></tr>
+            <tr data-type="ent,premium" data-price="24" data-score="9.2" data-rank="2"><td class="num">02</td><td><span class="nm">阿里云 香港</span><span class="sub2">Alibaba Cloud</span></td><td><span class="sbadge b">大厂生态</span><span class="sbadge c">精品线路</span></td><td class="price">¥24</td><td>精品 BGP / 普通 BGP</td><td>30M 峰值</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.2</td></tr>
             <tr data-type="ent" data-price="28" data-score="9.1" data-rank="3"><td class="num">03</td><td><span class="nm">腾讯云 香港</span><span class="sub2">Tencent Cloud</span></td><td><span class="sbadge b">轻量首选</span></td><td class="price">¥28</td><td>BGP 优化</td><td>30M 峰值</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.1</td></tr>
             <tr data-type="premium" data-price="56" data-score="9.0" data-rank="4"><td class="num">04</td><td><span class="nm">DMIT 香港</span><span class="sub2">dmit.io</span></td><td><span class="sbadge c">精品线路</span></td><td class="price">¥56</td><td>CN2 GIA / 普通 BGP</td><td>30–100M</td><td>支付宝 / PayPal / 信用卡</td><td class="num" style="font-weight:800">9.0</td></tr>
             <tr data-type="ent" data-price="30" data-score="9.0" data-rank="5"><td class="num">05</td><td><span class="nm">UCloud 香港</span><span class="sub2">优刻得</span></td><td><span class="sbadge b">中外均衡</span></td><td class="price">¥30</td><td>BGP / CN2</td><td>30M</td><td>支付宝 / 微信 / 对公</td><td class="num" style="font-weight:800">9.0</td></tr>
@@ -1350,70 +1350,99 @@ html.js .reveal.in{opacity:1;transform:none}
   });
 
   /* ---------- 5. 对比表筛选与排序 ---------- */
-  var tbody = $('#cmpBody');
-  if (tbody) {
-    var rows = $$('tr', tbody);
-    var original = rows.slice();
-    var currentFilter = 'all';
-    var currentSort = 'rank';
-    var countEl = $('#cmpCount');
+ var tbody = $('#cmpBody');
 
-    function applyFilter() {
-      var visible = 0;
-      rows.forEach(function (r) {
-        var type = r.getAttribute('data-type');
-        var show = currentFilter === 'all' || currentFilter === type;
-        r.style.display = show ? '' : 'none';
-        if (show) visible++;
-      });
-      if (countEl) countEl.textContent = String(visible);
-    }
+if (tbody) {
+  var rows = $$('tr', tbody);
+  var original = rows.slice();
+  var currentFilter = 'all';
+  var currentSort = 'rank';
+  var countEl = $('#cmpCount');
 
-    function applySort() {
-      var sorted = original.slice();
-      if (currentSort === 'asc') {
-        sorted.sort(function (a, b) {
-          return parseFloat(a.getAttribute('data-price')) - parseFloat(b.getAttribute('data-price'));
-        });
-      } else if (currentSort === 'desc') {
-        sorted.sort(function (a, b) {
-          return parseFloat(b.getAttribute('data-price')) - parseFloat(a.getAttribute('data-price'));
-        });
-      } else if (currentSort === 'score') {
-        sorted.sort(function (a, b) {
-          return parseFloat(b.getAttribute('data-score')) - parseFloat(a.getAttribute('data-score'));
-        });
-      } else {
-        sorted.sort(function (a, b) {
-          return parseFloat(a.getAttribute('data-rank')) - parseFloat(b.getAttribute('data-rank'));
-        });
-      }
-      var frag = document.createDocumentFragment();
-      sorted.forEach(function (r) { frag.appendChild(r); });
-      tbody.appendChild(frag);
-    }
+  function applyFilter() {
+    var visible = 0;
 
-    $$('.fbtn[data-filter]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        $$('.fbtn[data-filter]').forEach(function (b) { b.classList.remove('on'); });
-        btn.classList.add('on');
-        currentFilter = btn.getAttribute('data-filter');
-        applyFilter();
-      });
+    rows.forEach(function (r) {
+      var types = (r.getAttribute('data-type') || '')
+        .split(',')
+        .map(function (item) {
+          return item.trim();
+        });
+
+      var show =
+        currentFilter === 'all' ||
+        types.indexOf(currentFilter) !== -1;
+
+      r.style.display = show ? '' : 'none';
+
+      if (show) visible++;
     });
 
-    $$('.fbtn[data-sort]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        $$('.fbtn[data-sort]').forEach(function (b) { b.classList.remove('on'); });
-        btn.classList.add('on');
-        currentSort = btn.getAttribute('data-sort');
-        applySort();
-        applyFilter();
-      });
-    });
-
-    applyFilter();
+    if (countEl) {
+      countEl.textContent = String(visible);
+    }
   }
+
+  function applySort() {
+    var sorted = original.slice();
+
+    if (currentSort === 'asc') {
+      sorted.sort(function (a, b) {
+        return parseFloat(a.getAttribute('data-price')) -
+          parseFloat(b.getAttribute('data-price'));
+      });
+    } else if (currentSort === 'desc') {
+      sorted.sort(function (a, b) {
+        return parseFloat(b.getAttribute('data-price')) -
+          parseFloat(a.getAttribute('data-price'));
+      });
+    } else if (currentSort === 'score') {
+      sorted.sort(function (a, b) {
+        return parseFloat(b.getAttribute('data-score')) -
+          parseFloat(a.getAttribute('data-score'));
+      });
+    } else {
+      sorted.sort(function (a, b) {
+        return parseFloat(a.getAttribute('data-rank')) -
+          parseFloat(b.getAttribute('data-rank'));
+      });
+    }
+
+    var frag = document.createDocumentFragment();
+    sorted.forEach(function (r) {
+      frag.appendChild(r);
+    });
+    tbody.appendChild(frag);
+  }
+
+  $$('.fbtn[data-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      $$('.fbtn[data-filter]').forEach(function (b) {
+        b.classList.remove('on');
+      });
+
+      btn.classList.add('on');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  $$('.fbtn[data-sort]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      $$('.fbtn[data-sort]').forEach(function (b) {
+        b.classList.remove('on');
+      });
+
+      btn.classList.add('on');
+      currentSort = btn.getAttribute('data-sort');
+      applySort();
+      applyFilter();
+    });
+  });
+
+  applyFilter();
+}
+
 
   /* ---------- 6. 导航高亮 ---------- */
   var navLinks = $$('#nav a');
